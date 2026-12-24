@@ -2,9 +2,9 @@
 Title: The King's Speech
 Year: 2010
 Genre: Film
-Music: Symphony No. 7 in A major Op. 92 II. Allegretto
+Music: Symphony No. 7 in A major, Op. 92 II. Allegretto
 Composer: Ludwig van Beethoven (1770-1827)
-Disease: Stuttering 
+Disease: Stuttering
 ICD: 6A01.1
 ---
 
@@ -24,7 +24,7 @@ At my funeral, I would like Louis Armstrong's ["What a Wonderful World"](https:/
 ## My Questions
 
 1. Q1: When the recurring rhythm of the Allegretto fills each gap in the king's speech, whose voice does that sound become? `Week 6`
-2. Q2: In a scene where the crescendo promises an arrival before the king reaches it, how can music that promises restitution be heard again as the music of a quest? `Week 13`
+2. Q2: If the crescendo promises arrival before the King gets there, is the silence after the music stops the sound of that promise fulfilled, or the part the restitution narrative never lets us hear? `Week 13`
 3. Q3: [*The Intouchables*](./kim-yunsang.md) also has a scene where music connects a person with a disability to the person beside them. Reading the two works together, if the stammer remains after the speech ends yet I remember this scene as a moment of "overcoming," whose expectation is that memory coming from, and before that expectation, am I standing beside the person with the disability or in the audience? `Week 14`
 
 Why these questions matter: Holding on to them, I hear the crescendo not as a victory song but as music sounding beside a stammer that outlasts the speech, and I am made to examine the expectation I bring to listening.
@@ -46,7 +46,7 @@ Why these questions matter: Holding on to them, I hear the crescendo not as a vi
 ## 나의 질문
 
 1. Q1: 말이 끊기는 자리마다 알레그레토의 되풀이 리듬이 채워질 때, 그 소리는 누구의 목소리로 들리는가? `Week 6`
-2. Q2: 크레센도가 왕보다 먼저 도착을 약속하는 장면에서 복원을 약속하는 음악은 어떻게 탐구 서사의 음악으로 다시 들릴 수 있는가? `Week 13`
+2. Q2: 크레센도가 왕보다 먼저 도착을 약속한다면 음악이 멈춘 뒤의 침묵은 그 약속이 이루어진 소리일까, 복원 서사가 끝내 들려주지 않는 부분일까? `Week 13`
 3. Q3: [《언터처블: 1%의 우정》](./kim-yunsang.md)에서도 음악이 장애가 있는 사람과 그 곁의 사람을 잇는 장면이 나온다. 두 작품을 함께 놓고 볼 때, 연설이 끝나도 더듬거림이 남는데 이를 '극복'의 순간으로 기억한다면 그 기억은 누구의 기대에서 온 것이며 그 기대 앞에서 나는 장애가 있는 사람의 곁에 서 있는가, 청중석에 서 있는가? `Week 14`
 
 이 질문이 중요한 이유: 이 질문들을 붙들면 크레센도를 승리의 음악이 아니라, 연설이 끝난 뒤에도 남는 더듬거림 곁에서 울리는 음악으로 듣게 되고 그 소리를 듣는 나의 기대도 함께 돌아보게 된다.
